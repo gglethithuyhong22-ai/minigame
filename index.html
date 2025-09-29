@@ -1,0 +1,40 @@
+
+    <!DOCTYPE html>
+    <html lang="vi">
+    <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Game Kéo – Búa – Bao</title>
+      <link rel="stylesheet" href="style.css">
+      <script src="script.js" defer></script>
+    </head>
+    <body>
+      <div class="container">
+        <h1>🎮 Game Kéo – Búa – Bao</h1>
+    
+        <div class="scoreboard">
+          <div>🧑 Bạn: <span id="player-score">0</span></div>
+          <div>🤖 Máy: <span id="computer-score">0</span></div>
+        </div>
+    
+        <div class="choices">
+          <div class="choice" data-choice="rock">
+            <img src="image/rock.png" alt="Rock">
+            <p>Đá</p>
+          </div>
+          <div class="choice" data-choice="paper">
+            <img src="image/paper.png" alt="Paper">
+            <p>Giấy</p>
+          </div>
+          <div class="choice" data-choice="scissors">
+            <img src="image/scissors.png" alt="Scissors">
+            <p>Kéo</p>
+          </div>
+        </div>
+    
+        <div class="result">
+          <p id="result-text">Chọn một để bắt đầu!</p>
+        </div>
+      </div>
+    </body>
+    </html>
